@@ -1,2 +1,2 @@
-# Welcome to the official No Code wiki!
+### Welcome to the official No Code wiki!
 What's up. It's me blurryfxcedride. This is the official No Code wiki. Here you can find all the documentation you'll ever need about our No Code Project... hopefully.
