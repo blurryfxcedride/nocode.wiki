@@ -1,4 +1,3 @@
-# Documentation
 Welcome to the official documentation on how to use No Code. There isn't going to be much here though because it's pretty simple.
 
 ## How to use
